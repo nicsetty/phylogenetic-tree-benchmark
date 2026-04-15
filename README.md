@@ -120,30 +120,31 @@ This allows comparison of both computational efficiency and scalability of the a
 
 ---
 
-## Project Structure
+## 📁 Project Structure
 
-phylo_project/  
-│  
-├── data/  
-│   └── real.fasta  
-│  
-├── src/  
-│   ├── main.py  
-│   ├── fasta_utils.py  
-│   ├── distance.py  
-│   ├── upgma.py  
-│   ├── neighbor_joining.py  
-│   └── benchmark.py  
-│  
-├── results/  
-│   ├── sequences.txt  
-│   ├── distance_matrix.txt  
-│   ├── upgma_tree.txt  
-│   ├── nj_tree.txt  
-│   └── benchmark.txt  
-│  
-└── README.md  
-
+```text
+phylo_project/
+│
+├── data/
+│   └── real.fasta
+│
+├── src/
+│   ├── main.py
+│   ├── fasta_utils.py
+│   ├── distance.py
+│   ├── upgma.py
+│   ├── neighbor_joining.py
+│   └── benchmark.py
+│
+├── results/
+│   ├── sequences.txt
+│   ├── distance_matrix.txt
+│   ├── upgma_tree.txt
+│   ├── nj_tree.txt
+│   └── benchmark.txt
+│
+└── README.md
+```
 ---
 
 ## How to Run
@@ -187,12 +188,11 @@ After running the program, the following files will be generated inside the `res
 ## ⚖️ Algorithm Comparison
 
 | Feature | UPGMA | Neighbor Joining |
-|--------|------|----------------|
+|--------|------|------------------|
 | Type | Hierarchical clustering | Distance-based optimization |
 | Assumption | Constant evolution rate | No assumption |
 | Accuracy | Lower | Higher |
 | Tree shape | Symmetric | Flexible |
-
 ---
 
 ## 🚧 Limitations
